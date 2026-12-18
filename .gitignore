@@ -25,3 +25,6 @@ docs/
 *.py
 *.bat
 *.sh
+
+# Secrets — never commit real credentials
+src/main/resources/db.properties
